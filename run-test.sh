@@ -1,0 +1,1 @@
+k6 run --vus 20 --duration 1m --out influxdb=http://localhost:8086/k6 index.js # --summary-export=summary.json
